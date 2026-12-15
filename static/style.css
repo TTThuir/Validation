@@ -315,3 +315,15 @@ button:hover { transform: translateY(-2px); }
 
     #pinScreen { padding: 24px 12px; }
 }
+
+
+/* Petit logo du club, uniquement sur l'écran de connexion par code */
+.pin-club-logo {
+    display: block;
+    width: 64px;
+    height: 48px;
+    max-width: 64px;
+    max-height: 48px;
+    object-fit: contain;
+    margin: 0 auto 2px;
+}
