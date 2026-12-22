@@ -5,6 +5,9 @@
 # Enregistre les données en base SQL ;
 # attempts[ip]["count"] > 4  nombre de tentative avant blocage donc 5
 # attempts[ip]["time"] < 120 durée de blocage 60 secondes 
+#
+#
+
 
 from fastapi import APIRouter, Body, HTTPException, Request, Header, Depends
 from fastapi.responses import StreamingResponse
